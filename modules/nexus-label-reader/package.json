@@ -1,0 +1,6 @@
+{
+  "name": "nexus-label-reader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "On-device nutrition label text recognition for Nexus Meals"
+}

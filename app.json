@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Nexus Meals",
+    "slug": "nexus-meals",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "scheme": "nexusmeals",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nexusmeals.prototype"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "name": "Nexus Meals", "bundler": "metro" },
+    "plugins": [
+      "expo-sqlite",
+      ["expo-camera", { "cameraPermission": "Nexus Meals uses the camera to scan food barcodes.", "microphonePermission": false, "recordAudioAndroid": false }],
+      ["expo-image-picker", { "cameraPermission": "Nexus Meals photographs nutrition labels to read them privately on this iPhone.", "photosPermission": "Choose a nutrition-label photo to read privately on this iPhone.", "microphonePermission": false }]
+    ]
+  }
+}
